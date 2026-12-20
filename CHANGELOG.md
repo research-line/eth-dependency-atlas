@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Repository hygiene: added CI workflow (`.github/workflows/ci.yml`), Dependabot config for GitHub Actions, tooling-only `pyproject.toml`, `.gitignore` cache entries, and read-only contract tests (`tests/test_repo_contract.py`).
+- Documented `coll_final.py` in `scripts/README.md`.
+- Released dataset files (`data/`), reports (`reports/`), methods (`methods/`), scripts (`scripts/*.py`), and `CITATION.cff` remain unchanged.
+
 ## v0.3.0 — 2026-11-07 (first public release)
 
 - Repository made public; first Zenodo release of the dataset as of v0.3 (no data changes): concept DOI [10.5281/zenodo.24024060](https://doi.org/10.5281/zenodo.24024060), version DOI 10.5281/zenodo.24024062.

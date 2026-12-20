@@ -84,3 +84,9 @@ Plan.txt
 # local work outputs (abstracts are not redistributed)
 work/
 *_full.json
+
+# local test and linter caches
+.pytest_temp/
+.pytest_cache/
+.ruff_cache/
+.coverage
